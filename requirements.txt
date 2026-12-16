@@ -1,0 +1,10 @@
+# Core scientific stack (Python 3.10+ tested with Eclipse SUMO 1.28.0)
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+
+# Optional: required only for Stage 32B Double-DQN baseline (CPU-only is sufficient)
+torch>=2.2.0
+
+# Optional fallback if Node.js >= 18 is not installed (used by stage18/run.py)
+# quickjs==1.19.4

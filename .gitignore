@@ -1,0 +1,25 @@
+# Local simulation outputs, route XMLs, atomic caches, and locks
+runs/
+**/cache/
+**/parity_cache/
+**/repeat_cache/
+**/routes/
+**/*.rou.xml
+**/.run.lock
+**/*.tmp.*
+
+# PyTorch checkpoints & replay buffers (large binary artifacts)
+**/*.pt
+**/*.pth
+**/*.npz
+
+# Python / OS / IDE clutter
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
